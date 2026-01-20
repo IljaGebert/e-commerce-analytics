@@ -56,9 +56,6 @@ Create a high-level performance baseline of the marketplace.
 - Average Order Value (AOV)
 - Average Delivery Time
 
-**Why this matters:**  
-This establishes the macro view: growth, seasonality, volatility, and anomalies.
-
 **Visuals:**
 - KPI cards
 - GMV & AOV trends over time
@@ -133,10 +130,6 @@ Understand seller stability, seasonality, and growth patterns.
 - AOV
 - Delivery Days
 
-**Why this matters:**  
-Not all sellers are stable. Some spike, others churn.  
-This allows platform-level seller lifecycle understanding.
-
 ![Seller Over Time](images/seller_over_time.png)
 
 ---
@@ -172,24 +165,6 @@ This enables:
 
 ---
 
-## Design Philosophy
-
-This project was intentionally built as:
-
-✔ Business-first  
-✔ Decision-oriented  
-✔ Dashboard-driven  
-✔ Portfolio-optimized  
-✔ Modular  
-✔ Reproducible  
-
-Each analysis is:
-1. Written in SQL  
-2. Validated in Python  
-3. Visualized in Power BI  
-
----
-
 ## How to Run
 
 1. Clone repository
@@ -199,4 +174,5 @@ Each analysis is:
 5. Open Power BI file
 
 ---
+
 
