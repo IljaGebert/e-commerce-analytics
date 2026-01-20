@@ -106,7 +106,7 @@ Does faster delivery actually improve customer satisfaction?
 - Hidden Gems
 - Low Impact Sellers
 
-![Delivery vs Reviews](assets/delivery_vs_reviews.png)
+![Delivery vs Reviews](images/delivery_vs_reviews.png)
 
 ---
 
@@ -137,7 +137,7 @@ Understand seller stability, seasonality, and growth patterns.
 Not all sellers are stable. Some spike, others churn.  
 This allows platform-level seller lifecycle understanding.
 
-![Seller Over Time](assets/seller_over_time.png)
+![Seller Over Time](images/seller_over_time.png)
 
 ---
 
@@ -168,7 +168,7 @@ This enables:
 - Risk monitoring
 - Growth opportunities
   
-![Seller Segmentation](assets/seller_segmentation.png)
+![Seller Segmentation](images/seller_segmentation.png)
 
 ---
 
@@ -199,3 +199,4 @@ Each analysis is:
 5. Open Power BI file
 
 ---
+
