@@ -10,5 +10,5 @@ JOIN fact_order_items i ON o.order_id = i.order_id
 JOIN dim_sellers s ON i.seller_id = s.seller_id
 WHERE o.order_status = 'delivered'
 GROUP BY s.seller_id
-HAVING COUNT(DISTINCT o.order_id) >= 50
+HAVING COUNT(DISTINCT o.order_id) >= 100
 ORDER BY avg_delivery_days DESC;

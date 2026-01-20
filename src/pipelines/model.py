@@ -85,7 +85,8 @@ def build_fact_orders_agg(stg_orders, stg_order_items, stg_order_payments, stg_o
     # flags from staging
     flags = [f for f in ["payment_missing_flag","no_items_flag","approved_missing_flag","delivered_flag"] if f in df.columns]
 
-    cols_keep = ["order_id","customer_id","order_purchase_timestamp","order_status","n_items","gmv","payment_sum","delivery_days"] + flags
+    cols_keep = ["order_id","customer_id","order_purchase_timestamp","order_status","n_items","gmv","payment_sum","delivery_days", 
+                 "avg_review_score", "n_payments"] + flags
     exist = [c for c in cols_keep if c in df.columns]
     df = df[exist]
     return df

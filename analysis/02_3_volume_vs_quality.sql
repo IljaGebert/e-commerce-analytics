@@ -3,6 +3,8 @@
 SELECT
     s.seller_id,
     COUNT(DISTINCT o.order_id) AS n_orders,
+    ROUND(AVG(o.delivery_days), 1) AS avg_delivery_days,
+    ROUND(AVG(o.avg_review_score), 2) AS avg_review_score,
     ROUND(AVG(o.delivery_days), 1) AS avg_delivery_days
 FROM fact_orders_agg o
 JOIN fact_order_items i ON o.order_id = i.order_id
