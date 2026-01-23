@@ -61,7 +61,7 @@ Create a high-level performance baseline of the marketplace.
 - GMV & AOV trends over time
 - Delivery time trend
  
-![KPI Overview](images/kpi_overview.png)
+![KPI Overview](images/kpi_verview.png)
 
 ---
 
@@ -174,6 +174,7 @@ This enables:
 5. Open Power BI file
 
 ---
+
 
 
 
