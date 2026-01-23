@@ -165,6 +165,16 @@ This enables:
 
 ---
 
+## Key Insights & Business Recommendations
+
+- Overall: 99K orders, $13.59M GMV, AOV $137, Avg. Delivery 12 days across ~3,100 sellers.
+- Growth phase 2017–2018 with tripling of orders and GMV, followed by stabilization from mid-2018 onwards.
+- Strong dependence on top sellers: Star Sellers and High Performers dominate GMV contribution.
+- Logistics as a critical factor: Delays >12 days lead to significantly lower review scores (clear trend visible in scatter plot)
+→ Potential: Reducing average delivery time by 2–3 days could noticeably improve customer satisfaction.
+
+---
+
 ## How to Run
 
 1. Clone repository
@@ -174,6 +184,7 @@ This enables:
 5. Open Power BI file
 
 ---
+
 
 
 
